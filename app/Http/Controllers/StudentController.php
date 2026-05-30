@@ -7,9 +7,6 @@ use Illuminate\Http\Request;
 
 class StudentController extends Controller
 {
-    /**
-     * Display a listing of students.
-     */
     public function index()
     {
         $students = Student::orderBy('id', 'asc')->get();
@@ -17,17 +14,11 @@ class StudentController extends Controller
         return view('students.index', compact('students'));
     }
 
-    /**
-     * Show the form for creating a new student.
-     */
     public function create()
     {
         return view('students.create');
     }
 
-    /**
-     * Store a newly created student.
-     */
     public function store(Request $request)
     {
         $request->validate([
@@ -47,25 +38,16 @@ class StudentController extends Controller
             ->with('success', 'Student added successfully.');
     }
 
-    /**
-     * Display the specified student.
-     */
     public function show(Student $student)
     {
         return view('students.show', compact('student'));
     }
 
-    /**
-     * Show the form for editing the specified student.
-     */
     public function edit(Student $student)
     {
         return view('students.edit', compact('student'));
     }
 
-    /**
-     * Update the specified student.
-     */
     public function update(Request $request, Student $student)
     {
         $request->validate([
@@ -85,9 +67,6 @@ class StudentController extends Controller
             ->with('success', 'Student updated successfully.');
     }
 
-    /**
-     * Remove the specified student.
-     */
     public function destroy(Student $student)
     {
         $student->delete();

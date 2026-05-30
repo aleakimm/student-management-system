@@ -4,39 +4,7 @@
     <title>Add Student</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <style>
-
-        body{
-            background-color:#f4f6f9;
-        }
-
-        .card{
-            border:none;
-            border-radius:12px;
-            box-shadow:0 4px 12px rgba(0,0,0,0.08);
-        }
-
-        .card-header{
-            background:#1f4e79;
-            color:white;
-            border:none;
-            border-radius:12px 12px 0 0 !important;
-        }
-
-        .form-label{
-            font-weight:600;
-        }
-
-        .form-control{
-            border-radius:8px;
-        }
-
-        .btn{
-            border-radius:8px;
-        }
-
-    </style>
+    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
 
 </head>
 <body>
@@ -74,7 +42,7 @@
             @endif
 
             <form action="{{ route('students.store') }}"
-                  method="POST">
+                method="POST">
 
                 @csrf
 
@@ -85,10 +53,10 @@
                     </label>
 
                     <input type="text"
-                           name="name"
-                           class="form-control"
-                           value="{{ old('name') }}"
-                           placeholder="Enter student name">
+                        name="name"
+                        class="form-control"
+                        value="{{ old('name') }}"
+                        placeholder="Enter student name">
 
                 </div>
 
@@ -99,10 +67,10 @@
                     </label>
 
                     <input type="email"
-                           name="email"
-                           class="form-control"
-                           value="{{ old('email') }}"
-                           placeholder="Enter email address">
+                        name="email"
+                        class="form-control"
+                        value="{{ old('email') }}"
+                        placeholder="Enter email address">
 
                 </div>
 
@@ -113,10 +81,10 @@
                     </label>
 
                     <input type="number"
-                           name="age"
-                           class="form-control"
-                           value="{{ old('age') }}"
-                           placeholder="Enter age">
+                        name="age"
+                        class="form-control"
+                        value="{{ old('age') }}"
+                        placeholder="Enter age">
 
                 </div>
 
@@ -128,7 +96,7 @@
                 </button>
 
                 <a href="{{ route('students.index') }}"
-                   class="btn btn-outline-secondary">
+                class="btn btn-outline-secondary">
 
                     Cancel
 

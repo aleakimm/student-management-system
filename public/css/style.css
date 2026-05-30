@@ -1,0 +1,120 @@
+body{
+    background-color:#f4f6f9;
+}
+
+.page-title{
+    font-weight:700;
+    color:#1f4e79;
+}
+
+.card{
+    border:none;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.table thead th{
+    background:#1f4e79;
+    color:white;
+    border:none;
+    padding:15px;
+    font-weight:600;
+}
+
+.table tbody tr:hover{
+    background:#f8f9fa;
+}
+
+.btn{
+    border-radius:10px;
+    font-weight:500;
+}
+
+.badge-total{
+    font-size:14px;
+    padding:10px 15px;
+}
+
+.action-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    padding:6px 12px;
+    border-radius:50px;
+    font-size:13px;
+    transition:0.2s ease-in-out;
+}
+
+.action-btn i{
+    font-size:14px;
+}
+
+.btn-view{
+    background:#e0f2ff;
+    color:#0d6efd;
+    border:1px solid #b6e0ff;
+}
+
+.btn-view:hover{
+    background:#0d6efd;
+    color:white;
+}
+
+.btn-edit{
+    background:#fff3cd;
+    color:#b58900;
+    border:1px solid #ffe69c;
+}
+
+.btn-edit:hover{
+    background:#ffc107;
+    color:#000;
+}
+
+.btn-delete{
+    border-radius:50px;
+}
+
+.actions-wrapper{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+}
+
+.card-header{
+    background:#1f4e79;
+    color:white;
+    border:none;
+}
+
+.form-label{
+    font-weight:600;
+    color:#1f4e79;
+}
+
+.form-control{
+    border-radius:8px;
+    padding:10px;
+}
+
+.btn-primary{
+    background:#1f4e79;
+    border:none;
+}
+
+.btn-primary:hover{
+    background:#163a5c;
+}
+
+.btn-secondary{
+    border:none;
+}
+
+.error-box{
+    border-radius:8px;
+}
+
+.label{
+    color:#1f4e79;
+    font-weight:600;
+}

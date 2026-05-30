@@ -1,3 +1,16 @@
+# Student Management System
+
+A simple Laravel CRUD application for managing student records.
+
+## Features
+
+- Add student records
+- View student details
+- Edit student information
+- Delete student records
+- Form validation
+- Bootstrap 5 responsive interface
+
 # ⚙️ Setup Instructions
 
 Follow these steps to run the Student Management System locally:
